@@ -16,7 +16,6 @@ $user = $_POST['identifiant'] ?? '';
 $pass = $_POST['password'] ?? '';
 
 // Ouvre la connexion MySQL avant de rechercher l'utilisateur.
-// test
 $conn = new mysqli(
     'localhost',
     'root',
@@ -54,10 +53,15 @@ http_response_code(401);
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Connexion</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <p>Nom d'utilisateur ou mot de passe incorrect.</p>
-    <a href="login.php">Réessayer</a>
+<body class="login-page">
+    <main class="login-card" role="alert">
+        <h1>Connexion impossible</h1>
+        <p class="login-error">Nom d'utilisateur ou mot de passe incorrect.</p>
+        <a class="login-retry" href="login.php">Réessayer</a>
+    </main>
 </body>
 </html>
