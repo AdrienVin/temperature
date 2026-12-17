@@ -16,6 +16,7 @@ $user = $_POST['identifiant'] ?? '';
 $pass = $_POST['password'] ?? '';
 
 // Ouvre la connexion MySQL avant de rechercher l'utilisateur.
+// test
 $conn = new mysqli(
     'localhost',
     'root',
